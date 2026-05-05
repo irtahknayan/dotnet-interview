@@ -15,3 +15,6 @@ x86/
 
 # NuGet Packages
 *.nupkg
+/.github
+/TodoApi/obj
+/TodoApi.Tests/obj
